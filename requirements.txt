@@ -1,0 +1,19 @@
+# LangGraph Research Agent Dependencies
+
+# Core LangGraph framework
+langgraph>=0.0.20
+
+# LangChain ecosystem
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-openai>=0.0.5
+
+# Structured data handling
+pydantic>=2.0
+
+# Optional: for production web search (not required for demo)
+# brave-search>=1.0.0
+# tavily-python>=0.3.0
+
+# Optional: for better output formatting
+rich>=13.0
